@@ -1,0 +1,7 @@
+# Yaduraj Singh | Roll No: 245UAI130
+numpy
+pandas
+matplotlib
+scikit-learn
+tensorflow
+joblib
